@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+#b {
+  background: linear-gradient(transparent, black);
+}
+
+*{
+  font-family: 'helvetica neue';
+}
